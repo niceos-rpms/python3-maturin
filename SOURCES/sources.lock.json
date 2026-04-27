@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "maturin-1.8.3.tar.gz",
+      "gost12": "74ca5de6907cff4a58515f264da1235bf8c8cda528c0cac32fdb86acc10de8e4",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "maturin-1.8.3.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/30/0b/3fd746cf5cfa3c8d7e20ea08c0dbc2c2c765ae051d0fc43d808a38bc9548/maturin-1.8.3.tar.gz",
+      "sha256": "304762f86fd53a8031b1bf006d12572a2aa0a5235485031113195cc0152e1e12",
+      "size": 199656,
+      "token": "https://files.pythonhosted.org/packages/30/0b/3fd746cf5cfa3c8d7e20ea08c0dbc2c2c765ae051d0fc43d808a38bc9548/maturin-1.8.3.tar.gz",
+      "wanted": "maturin-1.8.3.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-maturin",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.8.3-1",
+    "name": "python3-maturin",
+    "release": "1",
+    "version": "1.8.3"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-maturin.spec",
+    "gost12": "f2c7f86436f3f8ee0b587416291d44ba0212fc7726135480afea29d1b5a723e3",
+    "preprocessed_sha256": "8377611ec0c0b6863ba980a243f1e7471c255fab9308ca930d4e53b78c62a55d",
+    "sha256": "b9b8b51ab6e7c3f027186a5d534a5b6cbb4d5589e66c62a346eca7024fc822ef"
+  }
+}

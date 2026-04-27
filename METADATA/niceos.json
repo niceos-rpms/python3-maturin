@@ -1,0 +1,106 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-maturin:python3-maturin:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "cargo",
+      "patchelf",
+      "python3-devel",
+      "python3-pip",
+      "python3-setuptools",
+      "python3-wheel",
+      "rust"
+    ],
+    "Requires": [
+      "patchelf",
+      "python3"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/maturin@1.8.3",
+    "purl_rpm": "pkg:rpm/python3-maturin@1.8.3-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "maturin",
+      "version": "1.8.3"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "cdb6e11a054ad616fee7920589539f6bb5cbc0bcdff2fc5ef6fdc09bd726ae20",
+  "metadata_format": 2,
+  "package_dir": "python3-maturin",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-maturin.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "maturin-1.8.3.tar.gz",
+        "gost12": "74ca5de6907cff4a58515f264da1235bf8c8cda528c0cac32fdb86acc10de8e4",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "maturin-1.8.3.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/30/0b/3fd746cf5cfa3c8d7e20ea08c0dbc2c2c765ae051d0fc43d808a38bc9548/maturin-1.8.3.tar.gz",
+        "sha256": "304762f86fd53a8031b1bf006d12572a2aa0a5235485031113195cc0152e1e12",
+        "size": 199656,
+        "token": "https://files.pythonhosted.org/packages/30/0b/3fd746cf5cfa3c8d7e20ea08c0dbc2c2c765ae051d0fc43d808a38bc9548/maturin-1.8.3.tar.gz",
+        "wanted": "maturin-1.8.3.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.8.3-1",
+    "gost12": "f2c7f86436f3f8ee0b587416291d44ba0212fc7726135480afea29d1b5a723e3",
+    "license": "MIT OR Apache-2.0",
+    "name_tag": "python3-maturin",
+    "preprocessed_sha256": "8377611ec0c0b6863ba980a243f1e7471c255fab9308ca930d4e53b78c62a55d",
+    "release": "1",
+    "sha256": "b9b8b51ab6e7c3f027186a5d534a5b6cbb4d5589e66c62a346eca7024fc822ef",
+    "summary": "Build and publish Rust packages for Python using Maturin",
+    "url": "https://pypi.org/project/maturin/",
+    "version": "1.8.3"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "pypi.org"
+    ]
+  }
+}

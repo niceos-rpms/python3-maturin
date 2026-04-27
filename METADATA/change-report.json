@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "python3-maturin",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.8.3-1",
+        "old": "1.8.3-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "python3-maturin",
+        "old": "python3-maturin"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.8.3",
+        "old": "1.8.3"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "maturin-1.8.3.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "b9b8b51ab6e7c3f027186a5d534a5b6cbb4d5589e66c62a346eca7024fc822ef",
+      "exists_in_core": true,
+      "new_sha256": "b9b8b51ab6e7c3f027186a5d534a5b6cbb4d5589e66c62a346eca7024fc822ef",
+      "old_lock_sha256": "b9b8b51ab6e7c3f027186a5d534a5b6cbb4d5589e66c62a346eca7024fc822ef"
+    },
+    "spec_file": "python3-maturin.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "python3-maturin",
+  "run_id": "20260427T175349Z"
+}

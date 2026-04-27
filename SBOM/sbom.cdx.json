@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/maturin/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT OR Apache-2.0"
+          }
+        }
+      ],
+      "name": "python3-maturin",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-maturin"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.8.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b9b8b51ab6e7c3f027186a5d534a5b6cbb4d5589e66c62a346eca7024fc822ef"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "cdb6e11a054ad616fee7920589539f6bb5cbc0bcdff2fc5ef6fdc09bd726ae20"
+        }
+      ],
+      "purl": "pkg:rpm/python3-maturin@1.8.3-1",
+      "type": "library",
+      "version": "1.8.3-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "304762f86fd53a8031b1bf006d12572a2aa0a5235485031113195cc0152e1e12"
+        }
+      ],
+      "name": "maturin-1.8.3.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/30/0b/3fd746cf5cfa3c8d7e20ea08c0dbc2c2c765ae051d0fc43d808a38bc9548/maturin-1.8.3.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "maturin-1.8.3.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "maturin",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-maturin"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-maturin"
+        }
+      ],
+      "purl": "pkg:pypi/maturin@1.8.3",
+      "type": "library",
+      "version": "1.8.3"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/maturin/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT OR Apache-2.0"
+          }
+        }
+      ],
+      "name": "python3-maturin",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-maturin"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.8.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b9b8b51ab6e7c3f027186a5d534a5b6cbb4d5589e66c62a346eca7024fc822ef"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "cdb6e11a054ad616fee7920589539f6bb5cbc0bcdff2fc5ef6fdc09bd726ae20"
+        }
+      ],
+      "purl": "pkg:rpm/python3-maturin@1.8.3-1",
+      "type": "library",
+      "version": "1.8.3-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
